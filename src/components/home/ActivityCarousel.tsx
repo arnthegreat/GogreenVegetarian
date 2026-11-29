@@ -68,7 +68,7 @@ export function ActivityCarousel({ navigate }: { navigate: Navigate }) {
     prev,
     next,
     interactionProps,
-  } = useCarousel(ACTIVITIES.length, 2000) // 2 seconds auto-advance
+  } = useCarousel(ACTIVITIES.length, 7000) // 2 seconds auto-advance
 
   const activity = ACTIVITIES[current]
 
